@@ -1,0 +1,9 @@
+This file was created using the 202410 CRSP database.
+  Average Value Weighted Returns -- Monthly
+,Agric,Food ,Soda ,Beer
+192607,   2.37,   0.12, -99.99,  -5.19
+192608,   2.23,   2.68, -99.99,  27.03
+
+  Average Equal Weighted Returns -- Monthly
+,Agric,Food ,Soda ,Beer
+192607,   1.00,   1.00,   1.00,   1.00
