@@ -1,0 +1,540 @@
+{
+  "generated_utc": "2026-12-13 17:43",
+  "market_data_through": "2026-10-30",
+  "note001": {
+    "accuracy": {
+      "QLIKE": {
+        "Rolling 22-day": 1.6442,
+        "EWMA (0.94)": 1.6007,
+        "GARCH-t": 1.5782,
+        "GJR-GARCH-t": 1.5491,
+        "HAR": 1.6011
+      },
+      "RMSE (x1e4)": {
+        "Rolling 22-day": 4.0967,
+        "EWMA (0.94)": 4.015,
+        "GARCH-t": 3.9617,
+        "GJR-GARCH-t": 3.8645,
+        "HAR": 3.979
+      },
+      "DM vs GJR (QLIKE)": {
+        "Rolling 22-day": 10.2354,
+        "EWMA (0.94)": 7.6892,
+        "GARCH-t": 7.0,
+        "GJR-GARCH-t": NaN,
+        "HAR": 6.361
+      }
+    },
+    "var_backtests": [
+      {
+        "level": "99%",
+        "model": "Historical simulation (500 days)",
+        "exceptions": 144,
+        "expected": 92.76,
+        "rate": 0.0155,
+        "kupiec_p": 0.0,
+        "christoffersen_p": 0.0,
+        "exceptions_2008": 22,
+        "exceptions_2020": 11
+      },
+      {
+        "level": "99%",
+        "model": "Normal, EWMA volatility",
+        "exceptions": 183,
+        "expected": 92.76,
+        "rate": 0.0197,
+        "kupiec_p": 0.0,
+        "christoffersen_p": 0.0139,
+        "exceptions_2008": 7,
+        "exceptions_2020": 12
+      },
+      {
+        "level": "99%",
+        "model": "Student-t, GJR-GARCH",
+        "exceptions": 147,
+        "expected": 92.76,
+        "rate": 0.0158,
+        "kupiec_p": 0.0,
+        "christoffersen_p": 0.3063,
+        "exceptions_2008": 5,
+        "exceptions_2020": 6
+      },
+      {
+        "level": "99%",
+        "model": "Filtered historical simulation",
+        "exceptions": 140,
+        "expected": 92.76,
+        "rate": 0.0151,
+        "kupiec_p": 0.0,
+        "christoffersen_p": 0.5596,
+        "exceptions_2008": 4,
+        "exceptions_2020": 6
+      },
+      {
+        "level": "95%",
+        "model": "Historical simulation (500 days)",
+        "exceptions": 510,
+        "expected": 463.8,
+        "rate": 0.055,
+        "kupiec_p": 0.0302,
+        "christoffersen_p": 0.0,
+        "exceptions_2008": 41,
+        "exceptions_2020": 22
+      },
+      {
+        "level": "95%",
+        "model": "Normal, EWMA volatility",
+        "exceptions": 516,
+        "expected": 463.8,
+        "rate": 0.0556,
+        "kupiec_p": 0.0145,
+        "christoffersen_p": 0.033,
+        "exceptions_2008": 21,
+        "exceptions_2020": 16
+      },
+      {
+        "level": "95%",
+        "model": "Student-t, GJR-GARCH",
+        "exceptions": 550,
+        "expected": 463.8,
+        "rate": 0.0593,
+        "kupiec_p": 0.0001,
+        "christoffersen_p": 0.5272,
+        "exceptions_2008": 22,
+        "exceptions_2020": 16
+      },
+      {
+        "level": "95%",
+        "model": "Filtered historical simulation",
+        "exceptions": 513,
+        "expected": 463.8,
+        "rate": 0.0553,
+        "kupiec_p": 0.0211,
+        "christoffersen_p": 0.7402,
+        "exceptions_2008": 20,
+        "exceptions_2020": 16
+      }
+    ],
+    "mc_10day_exceptions": {
+      "Monte Carlo GJR-GARCH-t": 7,
+      "Square-root-of-time normal": 10
+    },
+    "mc_10day_months": 441,
+    "gjr_latest": {
+      "alpha": 0.02705190909865421,
+      "gamma": 0.12434721228136311,
+      "beta": 0.901864609245534,
+      "nu": 7.323070084350564
+    }
+  },
+  "note002": {
+    "performance": {
+      "ann_return": {
+        "Buy and hold": 0.0906,
+        "HMM 2 states, 50% (primary)": 0.0598,
+        "HMM 2 states, 70%": 0.0663,
+        "HMM 3 states, 50%": 0.076,
+        "Trend, 40-week average": 0.0664,
+        "Volatility target 15%": 0.0823
+      },
+      "ann_vol": {
+        "Buy and hold": 0.1637,
+        "HMM 2 states, 50% (primary)": 0.1131,
+        "HMM 2 states, 70%": 0.1235,
+        "HMM 3 states, 50%": 0.1361,
+        "Trend, 40-week average": 0.1184,
+        "Volatility target 15%": 0.1539
+      },
+      "sharpe": {
+        "Buy and hold": 0.5536,
+        "HMM 2 states, 50% (primary)": 0.5284,
+        "HMM 2 states, 70%": 0.5363,
+        "HMM 3 states, 50%": 0.5588,
+        "Trend, 40-week average": 0.5607,
+        "Volatility target 15%": 0.5347
+      },
+      "max_drawdown": {
+        "Buy and hold": 0.5874,
+        "HMM 2 states, 50% (primary)": 0.3838,
+        "HMM 2 states, 70%": 0.4258,
+        "HMM 3 states, 50%": 0.4002,
+        "Trend, 40-week average": 0.3388,
+        "Volatility target 15%": 0.4623
+      },
+      "hit_rate": {
+        "Buy and hold": 0.5666,
+        "HMM 2 states, 50% (primary)": 0.4216,
+        "HMM 2 states, 70%": 0.4641,
+        "HMM 3 states, 50%": 0.4967,
+        "Trend, 40-week average": 0.4419,
+        "Volatility target 15%": 0.5662
+      },
+      "months": {
+        "Buy and hold": 2704.0,
+        "HMM 2 states, 50% (primary)": 2704.0,
+        "HMM 2 states, 70%": 2704.0,
+        "HMM 3 states, 50%": 2704.0,
+        "Trend, 40-week average": 2704.0,
+        "Volatility target 15%": 2704.0
+      },
+      "time_in_market": {
+        "Buy and hold": 1.0,
+        "HMM 2 states, 50% (primary)": 0.7408,
+        "HMM 2 states, 70%": 0.818,
+        "HMM 3 states, 50%": 0.8765,
+        "Trend, 40-week average": 0.77,
+        "Volatility target 15%": NaN
+      }
+    },
+    "episodes": {
+      "1987 crash (Sep-Dec 1987)": {
+        "Buy and hold": -0.2437,
+        "HMM 2 states, 50% (primary)": -0.1166,
+        "HMM 2 states, 70%": -0.1489,
+        "HMM 3 states, 50%": -0.1166,
+        "Trend, 40-week average": -0.1325,
+        "Volatility target 15%": -0.212
+      },
+      "Dot-com bust (2000-2002)": {
+        "Buy and hold": -0.4103,
+        "HMM 2 states, 50% (primary)": -0.3256,
+        "HMM 2 states, 70%": -0.3267,
+        "HMM 3 states, 50%": -0.3223,
+        "Trend, 40-week average": -0.2267,
+        "Volatility target 15%": -0.3715
+      },
+      "Global financial crisis (Oct 2007-Mar 2009)": {
+        "Buy and hold": -0.4486,
+        "HMM 2 states, 50% (primary)": -0.1436,
+        "HMM 2 states, 70%": -0.2021,
+        "HMM 3 states, 50%": -0.3524,
+        "Trend, 40-week average": -0.0916,
+        "Volatility target 15%": -0.3657
+      },
+      "Covid crash (Feb-Mar 2020)": {
+        "Buy and hold": -0.2538,
+        "HMM 2 states, 50% (primary)": -0.1248,
+        "HMM 2 states, 70%": -0.1248,
+        "HMM 3 states, 50%": -0.1248,
+        "Trend, 40-week average": -0.1248,
+        "Volatility target 15%": -0.2472
+      },
+      "2022 bear market": {
+        "Buy and hold": -0.1883,
+        "HMM 2 states, 50% (primary)": -0.1214,
+        "HMM 2 states, 70%": -0.0889,
+        "HMM 3 states, 50%": -0.1696,
+        "Trend, 40-week average": -0.0874,
+        "Volatility target 15%": -0.1761
+      }
+    },
+    "primary": "HMM 2 states, 50% (primary)",
+    "n_variants": 3,
+    "dsr_primary": 0.9998611337296656,
+    "psr_buy_hold": 0.9999495814758084,
+    "regime_switches_per_year": 4.133086876155268,
+    "latest_model": {
+      "weekly_mean": [
+        0.0028899264889647256,
+        -0.0030055498800351846
+      ],
+      "annual_vol": [
+        0.1077650020556667,
+        0.25796416398142313
+      ],
+      "expected_duration_weeks": [
+        39.13426361166379,
+        13.363605092624756
+      ]
+    },
+    "latest_turbulent_prob": 0.03511122789147449,
+    "latest_week": "2026-10-30"
+  },
+  "note003": {
+    "performance": {
+      "ann_return": {
+        "Cointegrated, entry 2.0 (primary)": -0.0112,
+        "Cointegrated, entry 1.5": -0.0123,
+        "Distance only, entry 2.0": -0.0074,
+        "Distance only, entry 1.5": -0.0081
+      },
+      "ann_vol": {
+        "Cointegrated, entry 2.0 (primary)": 0.0303,
+        "Cointegrated, entry 1.5": 0.032,
+        "Distance only, entry 2.0": 0.024,
+        "Distance only, entry 1.5": 0.025
+      },
+      "sharpe": {
+        "Cointegrated, entry 2.0 (primary)": -0.3702,
+        "Cointegrated, entry 1.5": -0.3845,
+        "Distance only, entry 2.0": -0.309,
+        "Distance only, entry 1.5": -0.3241
+      },
+      "max_drawdown": {
+        "Cointegrated, entry 2.0 (primary)": 0.4857,
+        "Cointegrated, entry 1.5": 0.5165,
+        "Distance only, entry 2.0": 0.3642,
+        "Distance only, entry 1.5": 0.3977
+      },
+      "hit_rate": {
+        "Cointegrated, entry 2.0 (primary)": 0.4767,
+        "Cointegrated, entry 1.5": 0.4842,
+        "Distance only, entry 2.0": 0.4797,
+        "Distance only, entry 1.5": 0.4802
+      },
+      "months": {
+        "Cointegrated, entry 2.0 (primary)": 13986.0,
+        "Cointegrated, entry 1.5": 13986.0,
+        "Distance only, entry 2.0": 13986.0,
+        "Distance only, entry 1.5": 13986.0
+      },
+      "share_of_days_active": {
+        "Cointegrated, entry 2.0 (primary)": 0.6591,
+        "Cointegrated, entry 1.5": 0.7584,
+        "Distance only, entry 2.0": 0.6719,
+        "Distance only, entry 1.5": 0.7598
+      }
+    },
+    "by_decade": {
+      "1970s": {
+        "Cointegrated, entry 2.0 (primary)": -1.134,
+        "Cointegrated, entry 1.5": -1.124,
+        "Distance only, entry 2.0": -0.967,
+        "Distance only, entry 1.5": -0.835
+      },
+      "1980s": {
+        "Cointegrated, entry 2.0 (primary)": -0.768,
+        "Cointegrated, entry 1.5": -0.637,
+        "Distance only, entry 2.0": -0.321,
+        "Distance only, entry 1.5": -0.437
+      },
+      "1990s": {
+        "Cointegrated, entry 2.0 (primary)": -0.136,
+        "Cointegrated, entry 1.5": -0.045,
+        "Distance only, entry 2.0": -0.368,
+        "Distance only, entry 1.5": -0.273
+      },
+      "2000s": {
+        "Cointegrated, entry 2.0 (primary)": 0.144,
+        "Cointegrated, entry 1.5": -0.072,
+        "Distance only, entry 2.0": -0.055,
+        "Distance only, entry 1.5": -0.117
+      },
+      "2010s": {
+        "Cointegrated, entry 2.0 (primary)": -0.045,
+        "Cointegrated, entry 1.5": -0.12,
+        "Distance only, entry 2.0": 0.098,
+        "Distance only, entry 1.5": 0.084
+      },
+      "2020s": {
+        "Cointegrated, entry 2.0 (primary)": -0.533,
+        "Cointegrated, entry 1.5": -0.528,
+        "Distance only, entry 2.0": -0.442,
+        "Distance only, entry 1.5": -0.549
+      }
+    },
+    "primary": "Cointegrated, entry 2.0 (primary)",
+    "n_variants": 4,
+    "dsr_primary": 0.0011961600461185206,
+    "t_stat_primary": -2.7579791775094784,
+    "gross_ann_return_primary": -0.009289009009008994,
+    "corr_with_market": 0.04916917692714075,
+    "latest_pairs": [
+      "Food / Aero",
+      "Food / Paper",
+      "Soda / Smoke",
+      "Toys / Hshld",
+      "PerSv / Insur",
+      "Food / BldMt",
+      "PerSv / Banks",
+      "Books / Chips",
+      "Hlth / Drugs",
+      "Agric / Books"
+    ],
+    "latest_median_half_life_days": 9.374552909315405
+  },
+  "note004": {
+    "performance": {
+      "ann_return": {
+        "Ridge regression": 0.0879,
+        "Gradient boosting": 0.0817,
+        "Momentum rule": 0.0822
+      },
+      "ann_vol": {
+        "Ridge regression": 0.1874,
+        "Gradient boosting": 0.1817,
+        "Momentum rule": 0.2161
+      },
+      "sharpe": {
+        "Ridge regression": 0.4691,
+        "Gradient boosting": 0.4494,
+        "Momentum rule": 0.3802
+      },
+      "max_drawdown": {
+        "Ridge regression": 0.527,
+        "Gradient boosting": 0.5088,
+        "Momentum rule": 0.6815
+      },
+      "hit_rate": {
+        "Ridge regression": 0.5636,
+        "Gradient boosting": 0.5588,
+        "Momentum rule": 0.5556
+      },
+      "months": {
+        "Ridge regression": 621.0,
+        "Gradient boosting": 621.0,
+        "Momentum rule": 621.0
+      },
+      "mean_rank_ic": {
+        "Ridge regression": 0.0552,
+        "Gradient boosting": 0.0502,
+        "Momentum rule": 0.05
+      },
+      "ic_t_stat": {
+        "Ridge regression": 5.1614,
+        "Gradient boosting": 5.0161,
+        "Momentum rule": 4.3682
+      },
+      "turnover_per_month": {
+        "Ridge regression": 2.1037,
+        "Gradient boosting": 2.2969,
+        "Momentum rule": 1.0866
+      },
+      "gross_ann_return": {
+        "Ridge regression": 0.1132,
+        "Gradient boosting": 0.1092,
+        "Momentum rule": 0.0952
+      }
+    },
+    "by_period": {
+      "1975-1999": {
+        "Ridge regression": 0.655,
+        "Gradient boosting": 0.744,
+        "Momentum rule": 0.623
+      },
+      "2000-2012": {
+        "Ridge regression": 0.132,
+        "Gradient boosting": 0.107,
+        "Momentum rule": 0.028
+      },
+      "2013-today": {
+        "Ridge regression": 0.574,
+        "Gradient boosting": 0.375,
+        "Momentum rule": 0.513
+      }
+    },
+    "n_models": 3,
+    "dsr_gradient_boosting": 0.9981061613916578,
+    "dsr_ridge": 0.9988477571359137,
+    "gbm_minus_momentum_ann": -0.0005364251207729298,
+    "gbm_minus_momentum_t": -0.026222167138126997,
+    "permutation_importance_split_year": 2000,
+    "permutation_importance": {
+      "mom_12_1": 0.0272,
+      "vol_trend": 0.0093,
+      "rev_1m": 0.0057,
+      "vol_12m": 0.0007,
+      "beta_36m": -0.0011
+    }
+  },
+  "note005": {
+    "performance": {
+      "ann_return": {
+        "Equal weight (1/N)": 0.0864,
+        "Sample mean-variance": 0.0832,
+        "Bayes-Stein means": 0.0737,
+        "Bayes-Stein + Ledoit-Wolf": 0.074,
+        "Bayesian predictive": 0.0814,
+        "Minimum variance (Ledoit-Wolf)": 0.0688
+      },
+      "ann_vol": {
+        "Equal weight (1/N)": 0.1499,
+        "Sample mean-variance": 0.1589,
+        "Bayes-Stein means": 0.1341,
+        "Bayes-Stein + Ledoit-Wolf": 0.1344,
+        "Bayesian predictive": 0.1549,
+        "Minimum variance (Ledoit-Wolf)": 0.1204
+      },
+      "sharpe": {
+        "Equal weight (1/N)": 0.5763,
+        "Sample mean-variance": 0.5234,
+        "Bayes-Stein means": 0.5495,
+        "Bayes-Stein + Ledoit-Wolf": 0.5505,
+        "Bayesian predictive": 0.5254,
+        "Minimum variance (Ledoit-Wolf)": 0.5714
+      },
+      "max_drawdown": {
+        "Equal weight (1/N)": 0.5264,
+        "Sample mean-variance": 0.5599,
+        "Bayes-Stein means": 0.5346,
+        "Bayes-Stein + Ledoit-Wolf": 0.5379,
+        "Bayesian predictive": 0.5538,
+        "Minimum variance (Ledoit-Wolf)": 0.4981
+      },
+      "hit_rate": {
+        "Equal weight (1/N)": 0.6061,
+        "Sample mean-variance": 0.5959,
+        "Bayes-Stein means": 0.6061,
+        "Bayes-Stein + Ledoit-Wolf": 0.6125,
+        "Bayesian predictive": 0.5996,
+        "Minimum variance (Ledoit-Wolf)": 0.5932
+      },
+      "months": {
+        "Equal weight (1/N)": 1084.0,
+        "Sample mean-variance": 1084.0,
+        "Bayes-Stein means": 1084.0,
+        "Bayes-Stein + Ledoit-Wolf": 1084.0,
+        "Bayesian predictive": 1084.0,
+        "Minimum variance (Ledoit-Wolf)": 1084.0
+      },
+      "ceq": {
+        "Equal weight (1/N)": 0.0302,
+        "Sample mean-variance": 0.02,
+        "Bayes-Stein means": 0.0287,
+        "Bayes-Stein + Ledoit-Wolf": 0.0288,
+        "Bayesian predictive": 0.0214,
+        "Minimum variance (Ledoit-Wolf)": 0.0326
+      },
+      "turnover_per_month": {
+        "Equal weight (1/N)": 0.023,
+        "Sample mean-variance": 0.151,
+        "Bayes-Stein means": 0.1137,
+        "Bayes-Stein + Ledoit-Wolf": 0.1143,
+        "Bayesian predictive": 0.1479,
+        "Minimum variance (Ledoit-Wolf)": 0.0436
+      },
+      "avg_max_weight": {
+        "Equal weight (1/N)": 0.1,
+        "Sample mean-variance": 0.6521,
+        "Bayes-Stein means": 0.5438,
+        "Bayes-Stein + Ledoit-Wolf": 0.5508,
+        "Bayesian predictive": 0.6271,
+        "Minimum variance (Ledoit-Wolf)": 0.6184
+      }
+    },
+    "avg_bayes_stein_shrinkage": 0.5895760594761705,
+    "avg_ledoit_wolf_shrinkage": 0.45294933032969636,
+    "vs_equal_weight": {
+      "Sample mean-variance": {
+        "sharpe_diff": -0.05285395694840489,
+        "t_stat_return_diff": -0.3386590075396438
+      },
+      "Bayes-Stein means": {
+        "sharpe_diff": -0.026802742547874625,
+        "t_stat_return_diff": -1.6998816343431842
+      },
+      "Bayes-Stein + Ledoit-Wolf": {
+        "sharpe_diff": -0.025841669956751634,
+        "t_stat_return_diff": -1.6431714963380741
+      },
+      "Bayesian predictive": {
+        "sharpe_diff": -0.05091181508939158,
+        "t_stat_return_diff": -0.5609951423999946
+      },
+      "Minimum variance (Ledoit-Wolf)": {
+        "sharpe_diff": -0.004912229160709547,
+        "t_stat_return_diff": -2.0058368181983424
+      }
+    }
+  }
+}
