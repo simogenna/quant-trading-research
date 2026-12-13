@@ -31,22 +31,40 @@ No number in [`results/`](results) is typed by hand.
 
 ## Findings so far
 
-- **Asymmetric GARCH forecasts volatility best, but 99% VaR still fails.** GJR-GARCH-t beats
-  EWMA, GARCH, HAR and rolling windows, and every Diebold–Mariano statistic is above 6. No
-  one-day 99% VaR model reaches the 1% exception rate: each produces about 1.5%. Filtered
-  historical simulation fixes the clustering, with 4 exceptions in 2008 against 22 for plain
-  historical simulation.
-- **Regime models cut crash losses, not risk-adjusted returns.** A two-state HMM read in real
-  time limited the 2008 loss to −14%, against −45% for buy and hold. Its Sharpe ratio is no
-  better, and a 40-week trend rule does the same job.
-- **Pairs trading on industries loses money, even gross of costs.** The Sharpe ratio is −0.37
-  over 1970-2026. Industries trend rather than revert, so stat arb belongs at stock level.
-- **In industry rotation, the signal is momentum and ML mainly adds risk control.** Gradient
-  boosting earns the same return as the momentum rule. It reaches a higher Sharpe ratio
-  (0.45 vs 0.38) through lower volatility.
-- **Bayesian estimators narrow the gap with 1/N but do not beat it.** Shrinkage halves the
-  Sharpe shortfall of plug-in mean-variance. Minimum variance gives the best
-  certainty-equivalent return.
+### 001 · Asymmetric GARCH forecasts volatility best, but 99% VaR still fails
+GJR-GARCH-t beats EWMA, GARCH, HAR and rolling windows; every Diebold–Mariano statistic is
+above 6. Even so, no one-day 99% VaR model reaches the 1% exception rate: all of them give
+about 1.5%. Filtered historical simulation adapts within days. In 2008 it had 4 exceptions,
+against 22 for plain historical simulation.
+
+![VaR exceptions](docs/001_var_exceptions.png)
+
+### 002 · Regime models cut crash losses, not risk-adjusted returns
+A two-state hidden Markov model, read in real time, limited the 2008 loss to −14%. Buy and
+hold lost −45%. Its Sharpe ratio is no better than buy and hold, however, and a 40-week trend
+rule does the same job.
+
+![Regimes](docs/002_regimes.png)
+
+### 003 · Pairs trading on industries loses money, even before costs
+The Sharpe ratio is −0.37 over 1970-2026. Industries trend rather than revert, so statistical
+arbitrage belongs at stock level.
+
+![Pairs trading](docs/003_statarb.png)
+
+### 004 · In industry rotation, the signal is momentum and ML adds risk control
+Gradient boosting earns the same return as the momentum rule. Its Sharpe ratio is higher
+(0.45 vs 0.38) because volatility and drawdowns are lower. Permutation importance confirms
+momentum as the dominant feature.
+
+![ML rotation](docs/004_ml_rotation.png)
+
+### 005 · Bayesian estimators narrow the gap with 1/N but do not beat it
+Over 90 years out of sample, shrinkage halves the Sharpe shortfall of plug-in mean-variance
+and cuts turnover. Minimum variance gives the best certainty-equivalent return and the
+smallest drawdown.
+
+![Bayesian portfolios](docs/005_bayesian_portfolios.png)
 
 ## Research standards
 
